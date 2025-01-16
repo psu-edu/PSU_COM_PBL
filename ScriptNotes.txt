@@ -4,12 +4,12 @@ JavaScript used in
   1301 GetDate; delayed display of patient presentation video
   1302 GetDate; delayed display of patient presentation video
   1303
-  1304
-  1305
+  1304 GetDate; delayed display of patient presentatino video
+  1305 GetDate; delayed display of patient presentation video
   1306
-  1307
+  1307 getDate; delayed display of endocarditis resources
   1308
-  1309
+  1309 GetDate; delayed display of patient presentation audio
   1310
   1311 
   1314 GoBack, GetDate; delayed display of emphysema pathology
@@ -20,11 +20,32 @@ JavaScript used in
 
 getDate function
   first web page to use date is PBL1301 for video of case presentation
-  used on PBL1301 to show patient presentation video after second day ends (November 15, 2023 09:50)
-  used on PBL1302 to show patient presentation video after second day ends (November 17, 2023 09:50)
+  used on PBL1301 to show patient presentation video after second day ends (November 13, 2024 09:50)
+  used on PBL1302 to show patient presentation video after second day ends (November 15, 2024 09:50)
   used in PBL1314
-    it shows "Path Image 1" before discovery day (January 23, 2023 09:50)
-    it shows "Emphysema" on that first Monday, after 09:50, when the diagnosis should be known
-  used on PBL1317 to obscure all pathology images until the end of day 1 PBL session (January 31, 2022 09:50)
-  used on PBL1315 to hide chest CT and angiogram until 8 am of second day (February 04 2022 08:00)
+    it shows "Path Image" on discovery day (January 22, 2025 09:50)
+    it shows "Emphysema" after 09:50, when the diagnosis should be known
+  used on PBL1317 to obscure all pathology images until the end of day 1 PBL session (January 27, 2025 09:50)
+  used on PBL1315 to hide chest CT and angiogram until 8 am of second day (January 31, 2025 08:00)
 
+PBL 1301 hypertension
+PBL 1302 PAD
+PBL 1303 pneumothorax
+PBL 1304 stable and unstable angina without injury 
+PBL 1305 myocardial infarction
+PBL 1306 aortic stenosis
+PBL 1307 MVP/endocarditis
+PBL 1308 congenital heart disease
+PBL 1309 heart failure
+PBL 1310 asthma
+PBL 1311 diffuse parenchymal lung disease
+PBL 1312 
+PBL 1313
+PBL 1314 COPD
+PBL 1315 cyanosis cases
+PBL 1316 abscess
+PBL 1317 pneumonia
+PBL 1318 atrial fibrillation/flutter
+
+Form and Function
+PBL 1102 osteosarcoma
