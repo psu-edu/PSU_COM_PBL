@@ -12,11 +12,18 @@ CONTENT="Pathology Slides, PSU, HMC, Hershey Medical Center, Penn State College 
 <base target="_self">
 </head>
 <script language="javascript">
-function PBLreveal() {
+function PBLreveal1() {
+  var now1 = new Date();
+<!-- This should be made visible after the differential diagnosis has been created on discovery day for case 1307 -->
+  var PBLfirst = new Date("December 09, 2026 08:30:00");
+  if (now1.getTime() > PBLfirst.getTime()) {return("true")}
+  else {return("false");}
+}
+function PBLreveal2() {
   var now = new Date();
-<!-- This should be made visible at once the differential diagnosis is complete the first PBL session for case 1307 -->
-  var PBLfirst = new Date("December 11, 2024 08:30:00");
-  if (now.getTime() > PBLfirst.getTime()) {return("true")}
+<!-- The patient presentation should be made visible after the student presentation on discussion day for case 1307 -->
+  var PBLsecond = new Date("December 11, 2026 08:30:00");
+  if (now.getTime() > PBLsecond.getTime()) {return("true")}
   else {return("false");}
 }
 </script>
@@ -77,13 +84,23 @@ topmargin="0" leftmargin="5">
 <p class="big">
 <font face="Arial" size="3" color="#000080"><b><a name="Resources">Resources</a></b></font><br>
 <script language="javascript">
-if (PBLreveal() == "true") {
-  document.write("<font size=\"2\" face=\"Arial\">&nbsp;&nbsp;<a target=\"display\" href=\"../cardio/Cardio_SS/IE_Prophylaxis2007.pdf\">Endocarditis Prophylaxis</font></a><br>");
-  document.write("<font size=\"2\" face=\"Arial\">&nbsp;&nbsp;<a target=\"display\" href=\"../cardio/Cardio_SS/DukeCriteria2023.pdf\">Duke Criteria 2023</font></a><br>");
-  document.write("<font size=\"2\" face=\"Arial\">&nbsp;&nbsp;<a target=\"display\" href=\"../cardio/Cardio_SS/AHA_InfectiveEndocarditis.pdf\">AHA Infective Endocarditis Statement</font></a></p>");
+if (PBLreveal1() == "true") {
+  document.write("<font size=\"2\" face=\"Arial\"> &nbsp;<a target=\"display\" href=\"../cardio/Cardio_SS/IE_Prophylaxis2007.pdf\">Endocarditis Prophylaxis</font></a><br>");
+  document.write("<font size=\"2\" face=\"Arial\"> &nbsp;<a target=\"display\" href=\"../cardio/Cardio_SS/DukeCriteria2023.pdf\">Duke Criteria 2023</font></a><br>");
+  document.write("<font size=\"2\" face=\"Arial\"> &nbsp;<a target=\"display\" href=\"../cardio/Cardio_SS/AHA_InfectiveEndocarditis.pdf\">AHA Infective Endocarditis Statement 2015</font></a><br>");
+  document.write("<font size=\"2\" face=\"Arial\"> &nbsp;<a target=\"display\" href=\"../cardio/Cardio_SS/InfectiveEndocarditis2026.pdf\">AHA Infective Endocarditis Statement 2026</font></a>");
 }
 else {
   document.write("<font face=\"Arial\" size=\"2\" color=\"#000080\">(Come back later...)</font>");
-}</script>
+}
+</script>
+</p>
+<p class="big">
+<script language="javascript">
+if (PBLreveal2() == "true") {
+  document.write("<hr class=\"new1\"><font size=\"2\" face=\"Arial\"> &nbsp;<a target=\"display\" href=\"../cardio/PBL1307PatientPresentation.htm\">Case Patient Presentation</font></a>");
+}
+</script>
+</p>
 </body>
 </html>

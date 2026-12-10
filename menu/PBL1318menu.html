@@ -12,16 +12,23 @@ CONTENT="Pathology Slides, PSU, HMC, Hershey Medical Center, Penn State College 
 <base target="_self">
 </head>
 
+
 <script language="javascript">
-function PBLreveal() {
+function PBLreveal1() {
+  var now1 = new Date();
+<!-- This should be made visible at the end of discovery day for case 1318 -->
+  var PBLfirst = new Date("December 2, 2026 09:50:00");
+  if (now1.getTime() > PBLfirst.getTime()) {return("true")}
+  else {return("false");}
+}
+function PBLreveal2() {
   var now = new Date();
-<!-- This should be made visible after the discovery day for case 1318 which is the second case that day -->
-  var PBLfirst = new Date("December 2, 2024 09:50:00");
-  if (now.getTime() > PBLfirst.getTime()) {return("true")}
+<!-- The patient presentation should be made visible after the student presentation on discussion day for case 1318 -->
+  var PBLsecond = new Date("December 6, 2026 08:30:00");
+  if (now.getTime() > PBLsecond.getTime()) {return("true")}
   else {return("false");}
 }
 </script>
-
 <body TEXT="#000000" BGCOLOR="#FCF8D3" LINK="#0000FF" VLINK="#0000FF" ALINK="#808080"
 topmargin="0" leftmargin="5">
 
@@ -34,13 +41,25 @@ topmargin="0" leftmargin="5">
 <p><font size="2" face="Arial"> &nbsp;<a target="display" href="../cardio/PBL1318_EKG2.htm">EKG 2, at 1 week</a></font></p>
 <p><font size="2" face="Arial"> &nbsp;<a target="display" href="../cardio/PBL1318_EKG3.htm">EKG 3, at 9 months</a></font></p>
 <p><font size="2" face="Arial"> &nbsp;<a target="display" href="../cardio/PBL1318_EKG4.htm">EKG 4, at 3 years</a></font></p>
-
+<hr>
+<p><font face="Arial" size="3" color="#000000"><b>Resources</b></font></p>
 <script language="javascript">
-if (PBLreveal() == "true") {
-  document.write("<hr class=\"new2\">");
-  document.write("<font face=\"Arial\" size=\"3\" color=\"#000080\"><b><a name=\"Resources\">Resources</a></b></font></p>");
+if (PBLreveal1() == "true") {
   document.write("<p><font size=\"2\" face=\"Arial\">&nbsp;&nbsp;<a target=\"display\" href=\"../cardio/Cardio_SS/AtrialFibrillationGuidelines2023.pdf\">Atrial Fibrillation Guidelines</font></a></p>");
 }
-</script>
+else {
+  document.write("<font face=\"Arial\" size=\"2\" color=\"#000080\">Guidelines (Come back later...)</font>");
+}</script>
+
+<p class="big">
+<hr>
+<p><font face="Arial" size="3" color="#000000"><b>Video</b></font></p>
+<script language="javascript">
+if (PBLreveal2() == "true") {
+  document.write("<font size=\"2\" face=\"Arial\">&nbsp;&nbsp;<a target=\"display\" href=\"../cardio/PBL1318PatientPresentation.htm\">Case Patient Presentation</font></a>");
+}
+else {
+  document.write("<font face=\"Arial\" size=\"2\" color=\"#000080\">Patient presentation (Come back later...)</font>");
+}</script>
 </body>
 </html>
